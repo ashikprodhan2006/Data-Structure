@@ -1,0 +1,1 @@
+{"name":"Local: binary_search","url":"d:\\Data Structure\\modul-2.5\\binary_search.cpp","tests":[{"id":1718180555526,"input":"6\n2 4 5 6 8 9\n8","output":"YES"},{"id":1718180597889,"input":"6\n2 4 5 6 8 9\n7","output":"NO"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Data Structure\\modul-2.5\\binary_search.cpp","group":"local","local":true}

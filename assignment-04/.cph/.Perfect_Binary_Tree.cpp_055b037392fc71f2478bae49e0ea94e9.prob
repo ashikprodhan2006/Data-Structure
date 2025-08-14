@@ -1,0 +1,1 @@
+{"name":"Local: Perfect_Binary_Tree","url":"d:\\Data Structure\\assignment-04\\Perfect_Binary_Tree.cpp","tests":[{"id":1724388076569,"input":"10 20 30 40 50 -1 60 -1 -1 -1 -1 -1 -1","output":"60"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Data Structure\\assignment-04\\Perfect_Binary_Tree.cpp","group":"local","local":true}

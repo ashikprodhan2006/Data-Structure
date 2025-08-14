@@ -1,0 +1,1 @@
+{"name":"Local: prefix_sum1","url":"d:\\Data Structure\\modul-2.5\\prefix_sum1.cpp","tests":[{"id":1718274197214,"input":"5\n1 2 3 4 5","output":"1 3 6 10 15"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Data Structure\\modul-2.5\\prefix_sum1.cpp","group":"local","local":true}

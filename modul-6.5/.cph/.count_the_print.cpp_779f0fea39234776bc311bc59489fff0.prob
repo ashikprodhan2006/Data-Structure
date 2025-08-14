@@ -1,0 +1,1 @@
+{"name":"Local: count_the_print","url":"d:\\Data Structure\\modul-6.5\\count_the_print.cpp","tests":[{"id":1719492917687,"input":"2 1 5 3 4 8 9 -1","output":"7"},{"id":1719492942545,"input":"5 1 4 5 -1","output":"4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Data Structure\\modul-6.5\\count_the_print.cpp","group":"local","local":true}

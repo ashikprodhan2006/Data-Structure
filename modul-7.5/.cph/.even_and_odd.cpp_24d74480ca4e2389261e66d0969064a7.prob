@@ -1,0 +1,1 @@
+{"name":"Local: even_and_odd","url":"d:\\Data Structure\\modul-7.5\\even_and_odd.cpp","tests":[{"id":1719488004310,"input":"2 1 3 1 3 5 6 -1","output":"2 5"},{"id":1719488815296,"input":"5 3 4 6 8 6 1 -1","output":"4 3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Data Structure\\modul-7.5\\even_and_odd.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: first_char_capical","url":"d:\\Data Structure\\modul-2.5\\first_char_capical.cpp","tests":[{"id":1718273314431,"input":"3\nhello\nworld\nexample\n","output":"Hello\nWorld\nExample\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Data Structure\\modul-2.5\\first_char_capical.cpp","group":"local","local":true}
